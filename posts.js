@@ -4,7 +4,7 @@ const POSTS = [
     "date": "2026-12-31",
     "title": "threats threats treat treatment",
     "text": "im trheattttening with my own brain rn is being so difficult but i know its just the relation between me and my fast thinking situation ,N i Feel Like everything should be rn. N i feel like i should be doing smt else rn ............................. thats always.................................  be like a paul mccartney pic",
-    "pic": "paul mccartney.jpg"
+    "pic": "pics/paul_mccartney.jpg"
   },
   {
     "date": "2026-12-30",
